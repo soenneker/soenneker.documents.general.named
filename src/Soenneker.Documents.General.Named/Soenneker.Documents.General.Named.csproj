@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Documents.General" Version="11.0.337" />
+        <PackageReference Include="Soenneker.Documents.General" Version="11.0.338" />
         <PackageReference Include="Soenneker.Documents.Typed.Named" Version="11.0.341" />
     </ItemGroup>
 </Project>
